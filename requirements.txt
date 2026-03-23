@@ -1,0 +1,9 @@
+fastapi[all]
+uvicorn
+langchain
+langchain-google-genai
+chromadb
+python-dotenv
+pypdf
+beautifulsoup4
+requests
