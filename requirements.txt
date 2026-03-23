@@ -2,8 +2,9 @@ fastapi[all]
 uvicorn
 langchain
 langchain-google-genai
-chromadb
+langchain-community
 python-dotenv
 pypdf
 beautifulsoup4
 requests
+gunicorn

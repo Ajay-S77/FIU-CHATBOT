@@ -1,0 +1,25 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+# fiu_docs_raw.pkl # We keep this for Vercel indexing? 
+# No, let's keep the final vector data for Vercel
+# fiu_vector_data.pkl 
+.vscode/
+.gemini/
+rca_diag.py
+test.py
+test2.py
+debug_rag.py
+working_chat_model.txt
+rca_output.txt
+rca_final.log
+test_experimental.py
+discover_models.py
+test_models.py
+rca_diag_final.py
+!fiu_vector_data.pkl
+# !fiu_docs_raw.pkl # Optional: If you want to push raw docs too
+*.pkl.tmp
